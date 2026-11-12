@@ -1,0 +1,253 @@
+import React from 'react';
+import { Phone } from 'lucide-react';
+import type { LangCode, LocaleDictionary } from '../i18n/types';
+import { IsometricAppIcon } from './IsometricAppIcon';
+import { TslLogo } from './TslLogo';
+
+interface CtaBannerFooterProps {
+  lang: LangCode;
+  t: LocaleDictionary;
+  onBookCall: () => void;
+  onOpenLegal: (type: 'privacy' | 'terms' | 'cookies') => void;
+}
+
+const StarburstIcon: React.FC = () => (
+  <svg viewBox="0 0 24 24" className="h-6 w-6 shrink-0 text-[#3b82f6]" fill="currentColor" aria-hidden="true">
+    <path d="M12 1L14.2 8.2L21.5 5.5L16.4 11.4L23 14.5L15.6 15.6L18 23L12 17.5L6 23L8.4 15.6L1 14.5L7.6 11.4L2.5 5.5L9.8 8.2L12 1Z" />
+  </svg>
+);
+
+export const CtaBannerFooter: React.FC<CtaBannerFooterProps> = ({
+  lang,
+  t,
+  onBookCall,
+  onOpenLegal,
+}) => {
+  const topTrack = [...t.ctaBanner.marqueeTop, ...t.ctaBanner.marqueeTop, ...t.ctaBanner.marqueeTop];
+  const bottomTrack = [
+    ...t.ctaBanner.marqueeBottom,
+    ...t.ctaBanner.marqueeBottom,
+    ...t.ctaBanner.marqueeBottom,
+  ];
+
+  return (
+    <div className="relative bg-[#04050a] text-white overflow-hidden">
+      {/* Top White-to-Dark Glowing Horizon Transition matching Image 7 */}
+      <div className="pointer-events-none relative h-28 sm:h-36 w-full bg-white overflow-hidden">
+        <div
+          className="absolute inset-x-0 -bottom-16 h-48 rounded-t-[100%] blur-2xl opacity-95"
+          style={{
+            background:
+              'radial-gradient(ellipse at center bottom, #04050a 28%, #4f46e5 62%, #93c5fd 85%, rgba(255,255,255,0) 100%)',
+          }}
+        />
+        <svg
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
+          className="absolute bottom-0 left-0 h-20 sm:h-28 w-full fill-[#04050a]"
+        >
+          <path d="M0,120 L0,76 Q720,-24 1440,76 L1440,120 Z" />
+        </svg>
+      </div>
+
+      {/* CTA Banner with Grid & Floating 3D Icons */}
+      <section className="relative bg-dark-grid pt-14 pb-20 sm:pt-20 sm:pb-24">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute top-0 left-1/2 h-64 w-[680px] -translate-x-1/2 rounded-full bg-blue-600/20 blur-[110px]"
+        />
+
+        <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 text-center">
+          {/* Floating 3D Isometric Badges matching Image 7 */}
+          <div className="pointer-events-none hidden md:block">
+            <div className="animate-float-left absolute left-4 top-6">
+              <IsometricAppIcon variant="blue" size="md" />
+            </div>
+            <div className="animate-float-right absolute right-6 -top-8">
+              <IsometricAppIcon variant="green" size="md" />
+            </div>
+            <div className="animate-float-right absolute right-2 -bottom-6">
+              <IsometricAppIcon variant="cyan" size="md" />
+            </div>
+          </div>
+
+          <h2 className="mx-auto max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl lg:text-[44px] leading-tight">
+            <span className="text-gradient-tsl-light block">{t.ctaBanner.titleGradient}</span>
+            <span className="text-white block mt-1">{t.ctaBanner.titleWhite}</span>
+          </h2>
+
+          <p className="mx-auto mt-5 max-w-lg text-sm sm:text-base text-slate-400 leading-relaxed">
+            {t.ctaBanner.subtitle}
+          </p>
+
+          <button
+            type="button"
+            onClick={onBookCall}
+            className="mt-8 inline-flex items-center gap-2 rounded-xl bg-[#1d7afc] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_10px_30px_-4px_rgba(29,122,252,0.7)] transition-all hover:bg-[#1a6be0] cursor-pointer"
+          >
+            <span>{t.ctaBanner.ctaButton}</span>
+            <Phone className="h-4 w-4" />
+          </button>
+        </div>
+
+        {/* Dual Marquee Strips matching Image 7 */}
+        <div className="mt-20 space-y-4 overflow-hidden select-none">
+          {/* Top Row */}
+          <div className="animate-marquee-left items-center gap-8">
+            {topTrack.map((word, idx) => (
+              <div key={idx} className="inline-flex items-center gap-8 whitespace-nowrap">
+                <span className="text-2xl sm:text-4xl font-bold tracking-wide text-white/95 uppercase">
+                  {word}
+                </span>
+                <StarburstIcon />
+              </div>
+            ))}
+          </div>
+
+          {/* Bottom Row */}
+          <div className="animate-marquee-right items-center gap-8">
+            {bottomTrack.map((word, idx) => (
+              <div key={idx} className="inline-flex items-center gap-8 whitespace-nowrap">
+                <span className="text-2xl sm:text-4xl font-bold tracking-wide text-white/85 uppercase">
+                  {word}
+                </span>
+                <StarburstIcon />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Dark Footer matching Image 7 */}
+      <footer className="border-t border-white/10 bg-[#030408] pt-14 pb-10">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
+            {/* Brand + Social */}
+            <div className="md:col-span-5 flex flex-col justify-between">
+              <div>
+                <a href={`/${lang}#hero`} className="inline-flex items-center">
+                  <TslLogo variant="dark" size="md" />
+                </a>
+                <p className="mt-4 max-w-xs text-xs sm:text-sm leading-relaxed text-slate-400">
+                  {t.footer.tagline}
+                </p>
+              </div>
+
+              <div className="mt-8">
+                <div className="text-xs font-medium text-slate-400 mb-3">{t.footer.followUs}</div>
+                <div className="flex items-center gap-2.5">
+                  {[
+                    { label: 'Telegram', code: 'TG', href: '#contact' },
+                    { label: 'Instagram', code: 'IG', href: '#contact' },
+                    { label: 'GitHub', code: 'GH', href: 'https://github.com/khabibovuz' },
+                    { label: 'LinkedIn', code: 'IN', href: '#contact' },
+                  ].map((soc) => (
+                    <a
+                      key={soc.label}
+                      href={soc.href}
+                      target={soc.href.startsWith('http') ? '_blank' : undefined}
+                      rel={soc.href.startsWith('http') ? 'noreferrer' : undefined}
+                      aria-label={soc.label}
+                      className="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-white/12 bg-white/[0.03] text-xs font-bold text-slate-300 transition-colors hover:border-[#1d7afc] hover:text-white"
+                    >
+                      {soc.code}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            {/* 3 Footer Columns */}
+            <div className="md:col-span-7 grid grid-cols-2 gap-8 sm:grid-cols-3">
+              <div>
+                <h3 className="text-sm font-semibold text-white">{t.footer.colCompany}</h3>
+                <ul className="mt-4 space-y-2.5">
+                  {t.footer.linksCompany.map((link) => (
+                    <li key={link.label}>
+                      <a
+                        href={link.href}
+                        className="text-xs sm:text-sm text-slate-400 transition-colors hover:text-white"
+                      >
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div>
+                <h3 className="text-sm font-semibold text-white">{t.footer.colServices}</h3>
+                <ul className="mt-4 space-y-2.5">
+                  {t.footer.linksServices.map((link) => (
+                    <li key={link.label}>
+                      <a
+                        href={link.href}
+                        className="text-xs sm:text-sm text-slate-400 transition-colors hover:text-white"
+                      >
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div>
+                <h3 className="text-sm font-semibold text-white">{t.footer.colSupport}</h3>
+                <ul className="mt-4 space-y-2.5">
+                  {t.footer.linksSupport.map((link) => (
+                    <li key={link.label}>
+                      {link.modal ? (
+                        <button
+                          type="button"
+                          onClick={() => onOpenLegal(link.modal!)}
+                          className="text-xs sm:text-sm text-slate-400 transition-colors hover:text-white cursor-pointer text-left"
+                        >
+                          {link.label}
+                        </button>
+                      ) : (
+                        <a
+                          href={link.href}
+                          className="text-xs sm:text-sm text-slate-400 transition-colors hover:text-white"
+                        >
+                          {link.label}
+                        </a>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          {/* Bottom Legal Row */}
+          <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-slate-500 sm:flex-row">
+            <div>{t.footer.copyright}</div>
+            <div className="flex items-center gap-5">
+              <button
+                type="button"
+                onClick={() => onOpenLegal('privacy')}
+                className="hover:text-slate-300 cursor-pointer"
+              >
+                {t.footer.privacy}
+              </button>
+              <button
+                type="button"
+                onClick={() => onOpenLegal('terms')}
+                className="hover:text-slate-300 cursor-pointer"
+              >
+                {t.footer.terms}
+              </button>
+              <button
+                type="button"
+                onClick={() => onOpenLegal('cookies')}
+                className="hover:text-slate-300 cursor-pointer"
+              >
+                {t.footer.cookies}
+              </button>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+};
