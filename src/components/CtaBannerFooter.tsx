@@ -32,22 +32,43 @@ export const CtaBannerFooter: React.FC<CtaBannerFooterProps> = ({
 
   return (
     <div className="relative bg-[#04050a] text-white overflow-hidden">
-      {/* Top White-to-Dark Glowing Horizon Transition matching Image 7 */}
-      <div className="pointer-events-none relative h-28 sm:h-36 w-full bg-white overflow-hidden">
+      {/* Top White-to-Dark Smooth Aurora Transition matching Reference */}
+      <div className="relative w-full h-44 sm:h-56 overflow-hidden pointer-events-none select-none">
+        {/* Layer 1: Inverted continuous multi-stop linear gradient from white to dark */}
         <div
-          className="absolute inset-x-0 -bottom-16 h-48 rounded-t-[100%] blur-2xl opacity-95"
+          className="absolute inset-0"
           style={{
             background:
-              'radial-gradient(ellipse at center bottom, #04050a 28%, #4f46e5 62%, #93c5fd 85%, rgba(255,255,255,0) 100%)',
+              'linear-gradient(180deg, #ffffff 0%, #bfdbfe 12%, #60a5fa 22%, #2563eb 38%, #14285e 60%, #060b1e 80%, #04050a 100%)',
           }}
         />
-        <svg
-          viewBox="0 0 1440 120"
-          preserveAspectRatio="none"
-          className="absolute bottom-0 left-0 h-20 sm:h-28 w-full fill-[#04050a]"
-        >
-          <path d="M0,120 L0,76 Q720,-24 1440,76 L1440,120 Z" />
-        </svg>
+
+        {/* Layer 2: Wide luminous electric-blue aurora glow */}
+        <div
+          className="absolute inset-x-[-10%] bottom-[15%] h-[85%] opacity-85 blur-[48px]"
+          style={{
+            background:
+              'radial-gradient(ellipse 70% 60% at 50% 50%, #60a5fa 0%, #3b82f6 40%, #1d4ed8 72%, transparent 100%)',
+          }}
+        />
+
+        {/* Layer 3: Central vibrant radiant light */}
+        <div
+          className="absolute inset-x-[-5%] bottom-[30%] h-[75%] opacity-90 blur-[36px]"
+          style={{
+            background:
+              'radial-gradient(ellipse 60% 50% at 50% 45%, #93c5fd 0%, #818cf8 40%, transparent 80%)',
+          }}
+        />
+
+        {/* Layer 4: Soft white mist blend at the top for 100% seamless flush transition from white section */}
+        <div
+          className="absolute inset-x-0 top-0 h-16 sm:h-20"
+          style={{
+            background:
+              'linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0.4) 60%, transparent 100%)',
+          }}
+        />
       </div>
 
       {/* CTA Banner with Grid & Floating 3D Icons */}
