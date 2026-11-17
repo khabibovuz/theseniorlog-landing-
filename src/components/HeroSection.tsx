@@ -72,9 +72,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ t }) => {
           {/* Ambient soft glow wrapping behind the logos */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -bottom-10 left-1/2 h-48 w-full max-w-5xl -translate-x-1/2 rounded-full opacity-40 blur-[75px]"
+            className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-40 w-full max-w-4xl rounded-full opacity-30 blur-[70px]"
             style={{
-              background: 'radial-gradient(ellipse, #3b82f6 0%, #1e40af 45%, transparent 75%)',
+              background: 'radial-gradient(ellipse, #3b82f6 0%, #1e40af 50%, transparent 80%)',
             }}
           />
 
@@ -134,41 +134,21 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ t }) => {
         </div>
       </div>
 
-      {/* Smooth Horizontal Aurora Glow Transition to White Section (Seamless, No Hard Line) */}
-      <div className="-mt-1 relative w-full h-44 sm:h-56 overflow-hidden pointer-events-none select-none">
-        {/* Layer 1: Seamless multi-stop linear gradient starting transparent to completely eliminate any dark edge */}
+      {/* Seamless Horizontal Aurora Glow Transition to White Section (Zero Lines, 100% Continuous Flow) */}
+      <div
+        aria-hidden="true"
+        className="relative w-full h-48 sm:h-64 pointer-events-none select-none"
+        style={{
+          background:
+            'linear-gradient(180deg, #04050a 0%, #04050a 10%, #081125 22%, #10214c 34%, #1c3777 46%, #2e53a3 58%, #5075ce 70%, #7e9ce4 80%, #b2c5f3 89%, #dfebfc 95%, #ffffff 100%)',
+        }}
+      >
+        {/* Soft centered radiant aurora highlight - smoothly fades into the base gradient */}
         <div
-          className="absolute inset-0"
+          className="absolute inset-x-0 top-[15%] h-[70%] opacity-70 blur-[40px]"
           style={{
             background:
-              'linear-gradient(180deg, rgba(4, 5, 10, 0) 0%, rgba(4, 5, 10, 0.5) 15%, #0a1435 32%, #1d4ed8 56%, #3b82f6 72%, #93c5fd 86%, #ffffff 100%)',
-          }}
-        />
-
-        {/* Layer 2: Wide luminous electric-blue aurora glow */}
-        <div
-          className="absolute inset-x-[-10%] top-[10%] h-[90%] opacity-90 blur-[44px]"
-          style={{
-            background:
-              'radial-gradient(ellipse 75% 60% at 50% 50%, #60a5fa 0%, #3b82f6 38%, #1d4ed8 68%, transparent 100%)',
-          }}
-        />
-
-        {/* Layer 3: Central vibrant sky-blue/lavender radiant light */}
-        <div
-          className="absolute inset-x-[-5%] top-[25%] h-[75%] opacity-90 blur-[32px]"
-          style={{
-            background:
-              'radial-gradient(ellipse 65% 50% at 50% 55%, #93c5fd 0%, #818cf8 38%, transparent 80%)',
-          }}
-        />
-
-        {/* Layer 4: Soft white mist blend at the bottom for 100% seamless flush finish into white */}
-        <div
-          className="absolute inset-x-0 bottom-0 h-16 sm:h-20"
-          style={{
-            background:
-              'linear-gradient(180deg, transparent 0%, rgba(255, 255, 255, 0.5) 45%, #ffffff 100%)',
+              'radial-gradient(ellipse 65% 50% at 50% 50%, rgba(147, 197, 253, 0.5) 0%, rgba(59, 130, 246, 0.35) 40%, rgba(29, 78, 216, 0.15) 70%, transparent 95%)',
           }}
         />
       </div>

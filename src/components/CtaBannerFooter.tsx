@@ -33,41 +33,21 @@ export const CtaBannerFooter: React.FC<CtaBannerFooterProps> = ({
 
   return (
     <div className="relative bg-[#04050a] text-white overflow-hidden">
-      {/* Top White-to-Dark Smooth Aurora Transition matching Reference */}
-      <div className="relative w-full h-44 sm:h-56 overflow-hidden pointer-events-none select-none">
-        {/* Layer 1: Inverted continuous multi-stop linear gradient from white to dark */}
+      {/* Top White-to-Dark Smooth Aurora Transition matching Reference (Zero Lines, 100% Continuous Flow) */}
+      <div
+        aria-hidden="true"
+        className="relative w-full h-48 sm:h-64 pointer-events-none select-none"
+        style={{
+          background:
+            'linear-gradient(180deg, #ffffff 0%, #dfebfc 5%, #b2c5f3 11%, #7e9ce4 20%, #5075ce 30%, #2e53a3 42%, #1c3777 54%, #10214c 66%, #081125 78%, #04050a 90%, #04050a 100%)',
+        }}
+      >
+        {/* Soft centered radiant aurora highlight - smoothly fades into the base gradient */}
         <div
-          className="absolute inset-0"
+          className="absolute inset-x-0 top-[15%] h-[70%] opacity-70 blur-[40px]"
           style={{
             background:
-              'linear-gradient(180deg, #ffffff 0%, #bfdbfe 12%, #60a5fa 22%, #2563eb 38%, #14285e 60%, #060b1e 80%, #04050a 100%)',
-          }}
-        />
-
-        {/* Layer 2: Wide luminous electric-blue aurora glow */}
-        <div
-          className="absolute inset-x-[-10%] bottom-[15%] h-[85%] opacity-85 blur-[48px]"
-          style={{
-            background:
-              'radial-gradient(ellipse 70% 60% at 50% 50%, #60a5fa 0%, #3b82f6 40%, #1d4ed8 72%, transparent 100%)',
-          }}
-        />
-
-        {/* Layer 3: Central vibrant radiant light */}
-        <div
-          className="absolute inset-x-[-5%] bottom-[30%] h-[75%] opacity-90 blur-[36px]"
-          style={{
-            background:
-              'radial-gradient(ellipse 60% 50% at 50% 45%, #93c5fd 0%, #818cf8 40%, transparent 80%)',
-          }}
-        />
-
-        {/* Layer 4: Soft white mist blend at the top for 100% seamless flush transition from white section */}
-        <div
-          className="absolute inset-x-0 top-0 h-16 sm:h-20"
-          style={{
-            background:
-              'linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0.4) 60%, transparent 100%)',
+              'radial-gradient(ellipse 65% 50% at 50% 50%, rgba(147, 197, 253, 0.5) 0%, rgba(59, 130, 246, 0.35) 40%, rgba(29, 78, 216, 0.15) 70%, transparent 95%)',
           }}
         />
       </div>
