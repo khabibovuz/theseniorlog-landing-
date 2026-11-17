@@ -6,7 +6,6 @@ import { HeroSection } from '../components/HeroSection';
 import { SolutionsSection } from '../components/SolutionsSection';
 import { PerformanceSection } from '../components/PerformanceSection';
 import { ServicesSection } from '../components/ServicesSection';
-import { PricingSection } from '../components/PricingSection';
 import { TestimonialsSection } from '../components/TestimonialsSection';
 import { ContactSection } from '../components/ContactSection';
 import { NetworkSection } from '../components/NetworkSection';
@@ -21,9 +20,6 @@ interface LandingPageProps {
 export const LandingPage: React.FC<LandingPageProps> = ({ lang }) => {
   const t: LocaleDictionary = translations[lang];
 
-  const [selectedService, setSelectedService] = useState<string | null>(null);
-  const [contactMode, setContactMode] = useState<'quote' | 'call' | null>(null);
-  const [planNote, setPlanNote] = useState<string | null>(null);
   const [activeSolution, setActiveSolution] = useState<SolutionItem | null>(null);
   const [legalModal, setLegalModal] = useState<'privacy' | 'terms' | 'cookies' | null>(null);
 
@@ -41,10 +37,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ lang }) => {
     setMeta('meta[property="og:description"]', t.meta.ogDescription);
   }, [lang, t]);
 
-  const scrollToContact = (mode: 'quote' | 'call', serviceKey?: string, note?: string) => {
-    setContactMode(mode);
-    if (serviceKey) setSelectedService(serviceKey);
-    if (note) setPlanNote(note);
+  const scrollToContact = () => {
     const el = document.getElementById('contact');
     el?.scrollIntoView({ behavior: 'smooth' });
   };
@@ -59,30 +52,22 @@ export const LandingPage: React.FC<LandingPageProps> = ({ lang }) => {
         <PerformanceSection t={t} />
         <ServicesSection
           t={t}
-          onSelectService={(serviceKey) => scrollToContact('quote', serviceKey)}
-        />
-        <PricingSection
-          t={t}
-          onSubscribe={() => scrollToContact('quote', undefined, `${t.pricing.planName} (${t.pricing.price}${t.pricing.period})`)}
-          onBookCall={() => scrollToContact('call')}
+          onSelectService={() => scrollToContact()}
         />
         <TestimonialsSection t={t} />
         <ContactSection
           lang={lang}
           t={t}
-          preselectedService={selectedService}
-          preselectedMode={contactMode}
-          preselectedPlan={planNote}
           onOpenLegal={(type) => setLegalModal(type)}
         />
         <NetworkSection t={t} />
-        <FaqSection t={t} onBookCall={() => scrollToContact('call')} />
+        <FaqSection t={t} onBookCall={() => scrollToContact()} />
       </main>
 
       <CtaBannerFooter
         lang={lang}
         t={t}
-        onBookCall={() => scrollToContact('call')}
+        onBookCall={() => scrollToContact()}
         onOpenLegal={(type) => setLegalModal(type)}
       />
 
@@ -90,9 +75,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({ lang }) => {
         solution={activeSolution}
         t={t}
         onClose={() => setActiveSolution(null)}
-        onRequestDemo={(name) => {
+        onRequestDemo={() => {
           setActiveSolution(null);
-          scrollToContact('quote', undefined, `Demo: ${name}`);
+          scrollToContact();
         }}
       />
 

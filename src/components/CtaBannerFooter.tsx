@@ -1,8 +1,9 @@
 import React from 'react';
-import { Phone } from 'lucide-react';
+import { Phone, Mail } from 'lucide-react';
 import type { LangCode, LocaleDictionary } from '../i18n/types';
 import { IsometricAppIcon } from './IsometricAppIcon';
 import { TslLogo } from './TslLogo';
+import { TelegramIcon, InstagramIcon } from './ContactSection';
 
 interface CtaBannerFooterProps {
   lang: LangCode;
@@ -79,7 +80,7 @@ export const CtaBannerFooter: React.FC<CtaBannerFooterProps> = ({
         />
 
         <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 text-center">
-          {/* Floating 3D Isometric Badges matching Image 7 */}
+          {/* Floating 3D Isometric Badges */}
           <div className="pointer-events-none hidden md:block">
             <div className="animate-float-left absolute left-4 top-6">
               <IsometricAppIcon variant="blue" size="md" />
@@ -111,7 +112,7 @@ export const CtaBannerFooter: React.FC<CtaBannerFooterProps> = ({
           </button>
         </div>
 
-        {/* Dual Marquee Strips matching Image 7 */}
+        {/* Dual Marquee Strips */}
         <div className="mt-20 space-y-4 overflow-hidden select-none">
           {/* Top Row */}
           <div className="animate-marquee-left items-center gap-8">
@@ -139,11 +140,11 @@ export const CtaBannerFooter: React.FC<CtaBannerFooterProps> = ({
         </div>
       </section>
 
-      {/* Dark Footer matching Image 7 */}
+      {/* Dark Footer */}
       <footer className="border-t border-white/10 bg-[#030408] pt-14 pb-10">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
-            {/* Brand + Social */}
+            {/* Brand + Direct Contacts & Socials */}
             <div className="md:col-span-5 flex flex-col justify-between">
               <div>
                 <a href={`/${lang}#hero`} className="inline-flex items-center">
@@ -152,28 +153,60 @@ export const CtaBannerFooter: React.FC<CtaBannerFooterProps> = ({
                 <p className="mt-4 max-w-xs text-xs sm:text-sm leading-relaxed text-slate-400">
                   {t.footer.tagline}
                 </p>
+
+                {/* Direct Phone & Email in Footer */}
+                <div className="mt-5 space-y-2">
+                  <a
+                    href="tel:+998502222213"
+                    className="inline-flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-slate-300 transition-colors hover:text-blue-400"
+                  >
+                    <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-white/5 border border-white/10 text-blue-400">
+                      <Phone className="h-3.5 w-3.5" />
+                    </span>
+                    <span>+998 50 222 22 13</span>
+                  </a>
+                  <br />
+                  <a
+                    href="mailto:theseniorloguz@gmail.com"
+                    className="inline-flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-slate-300 transition-colors hover:text-indigo-400"
+                  >
+                    <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-white/5 border border-white/10 text-indigo-400">
+                      <Mail className="h-3.5 w-3.5" />
+                    </span>
+                    <span>theseniorloguz@gmail.com</span>
+                  </a>
+                </div>
               </div>
 
-              <div className="mt-8">
-                <div className="text-xs font-medium text-slate-400 mb-3">{t.footer.followUs}</div>
-                <div className="flex items-center gap-2.5">
-                  {[
-                    { label: 'Telegram', code: 'TG', href: '#contact' },
-                    { label: 'Instagram', code: 'IG', href: '#contact' },
-                    { label: 'GitHub', code: 'GH', href: 'https://github.com/khabibovuz' },
-                    { label: 'LinkedIn', code: 'IN', href: '#contact' },
-                  ].map((soc) => (
-                    <a
-                      key={soc.label}
-                      href={soc.href}
-                      target={soc.href.startsWith('http') ? '_blank' : undefined}
-                      rel={soc.href.startsWith('http') ? 'noreferrer' : undefined}
-                      aria-label={soc.label}
-                      className="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-white/12 bg-white/[0.03] text-xs font-bold text-slate-300 transition-colors hover:border-[#1d7afc] hover:text-white"
-                    >
-                      {soc.code}
-                    </a>
-                  ))}
+              {/* Social Media Channels with Interactive Hover */}
+              <div className="mt-7">
+                <div className="text-xs font-medium uppercase tracking-wider text-slate-400 mb-3">
+                  {t.footer.followUs}
+                </div>
+                <div className="flex items-center gap-3">
+                  {/* Telegram */}
+                  <a
+                    href="https://t.me/theseniorlog"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Telegram"
+                    className="group inline-flex items-center gap-2 rounded-xl border border-white/12 bg-white/[0.04] px-3.5 py-2 text-xs font-semibold text-slate-300 transition-all duration-300 hover:-translate-y-0.5 hover:border-sky-500/70 hover:bg-sky-500/10 hover:text-sky-400 hover:shadow-[0_0_20px_rgba(56,189,248,0.25)]"
+                  >
+                    <TelegramIcon className="h-4 w-4 text-sky-400 transition-transform group-hover:scale-110" />
+                    <span>@theseniorlog</span>
+                  </a>
+
+                  {/* Instagram */}
+                  <a
+                    href="https://instagram.com/theseniorlog"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                    className="group inline-flex items-center gap-2 rounded-xl border border-white/12 bg-white/[0.04] px-3.5 py-2 text-xs font-semibold text-slate-300 transition-all duration-300 hover:-translate-y-0.5 hover:border-pink-500/70 hover:bg-pink-500/10 hover:text-pink-400 hover:shadow-[0_0_20px_rgba(244,63,94,0.25)]"
+                  >
+                    <InstagramIcon className="h-4 w-4 text-pink-400 transition-transform group-hover:scale-110" />
+                    <span>@theseniorlog</span>
+                  </a>
                 </div>
               </div>
             </div>

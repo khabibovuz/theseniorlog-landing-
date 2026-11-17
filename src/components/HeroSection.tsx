@@ -7,21 +7,13 @@ interface HeroSectionProps {
   t: LocaleDictionary;
 }
 
-const AVATARS = [
-  { initials: 'AK', bg: 'bg-gradient-to-br from-blue-500 to-indigo-700' },
-  { initials: 'SM', bg: 'bg-gradient-to-br from-emerald-500 to-teal-700' },
-  { initials: 'DR', bg: 'bg-gradient-to-br from-violet-500 to-purple-700' },
-  { initials: 'TN', bg: 'bg-gradient-to-br from-sky-500 to-blue-700' },
-  { initials: 'EL', bg: 'bg-gradient-to-br from-amber-500 to-orange-700' },
-];
-
 export const HeroSection: React.FC<HeroSectionProps> = ({ t }) => {
   return (
     <section
       id="hero"
       className="relative overflow-hidden bg-[#04050a] pt-28 sm:pt-36 text-white"
     >
-      {/* Top Cosmic Radial Glow matching Image 1 */}
+      {/* Top Cosmic Radial Glow */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-24 left-1/2 h-[540px] w-[960px] -translate-x-1/2 rounded-full opacity-60 blur-[130px]"
@@ -32,24 +24,6 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ t }) => {
       />
 
       <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-center">
-        {/* Customer Proof Pill */}
-        <div className="mb-8 inline-flex items-center gap-3.5">
-          <div className="flex -space-x-2.5">
-            {AVATARS.map((av, idx) => (
-              <span
-                key={idx}
-                className={`inline-flex h-9 w-9 items-center justify-center rounded-full border-2 border-[#04050a] text-[11px] font-bold text-white shadow-md ${av.bg}`}
-              >
-                {av.initials}
-              </span>
-            ))}
-          </div>
-          <div className="text-left leading-tight">
-            <div className="text-base font-bold text-white">{t.hero.customersCount}</div>
-            <div className="text-xs text-slate-400">{t.hero.customersLabel}</div>
-          </div>
-        </div>
-
         {/* Hero Headline with Signature Blue Arrow Pill */}
         <h1 className="mx-auto max-w-4xl text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-[64px] leading-[1.12]">
           <span className="block">
@@ -160,32 +134,32 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ t }) => {
         </div>
       </div>
 
-      {/* Smooth Horizontal Aurora Glow Transition to White Section (matches Reference Image 2) */}
-      <div className="relative w-full h-44 sm:h-56 overflow-hidden pointer-events-none select-none">
-        {/* Layer 1: Continuous multi-stop linear gradient from dark to pure white */}
+      {/* Smooth Horizontal Aurora Glow Transition to White Section (Seamless, No Hard Line) */}
+      <div className="-mt-1 relative w-full h-44 sm:h-56 overflow-hidden pointer-events-none select-none">
+        {/* Layer 1: Seamless multi-stop linear gradient starting transparent to completely eliminate any dark edge */}
         <div
           className="absolute inset-0"
           style={{
             background:
-              'linear-gradient(180deg, #04050a 0%, #060b1e 22%, #14285e 42%, #2563eb 64%, #60a5fa 78%, #bfdbfe 88%, #ffffff 100%)',
+              'linear-gradient(180deg, rgba(4, 5, 10, 0) 0%, rgba(4, 5, 10, 0.5) 15%, #0a1435 32%, #1d4ed8 56%, #3b82f6 72%, #93c5fd 86%, #ffffff 100%)',
           }}
         />
 
         {/* Layer 2: Wide luminous electric-blue aurora glow */}
         <div
-          className="absolute inset-x-[-10%] top-[15%] h-[85%] opacity-85 blur-[48px]"
+          className="absolute inset-x-[-10%] top-[10%] h-[90%] opacity-90 blur-[44px]"
           style={{
             background:
-              'radial-gradient(ellipse 70% 60% at 50% 50%, #60a5fa 0%, #3b82f6 40%, #1d4ed8 72%, transparent 100%)',
+              'radial-gradient(ellipse 75% 60% at 50% 50%, #60a5fa 0%, #3b82f6 38%, #1d4ed8 68%, transparent 100%)',
           }}
         />
 
         {/* Layer 3: Central vibrant sky-blue/lavender radiant light */}
         <div
-          className="absolute inset-x-[-5%] top-[30%] h-[75%] opacity-90 blur-[36px]"
+          className="absolute inset-x-[-5%] top-[25%] h-[75%] opacity-90 blur-[32px]"
           style={{
             background:
-              'radial-gradient(ellipse 60% 50% at 50% 55%, #93c5fd 0%, #818cf8 40%, transparent 80%)',
+              'radial-gradient(ellipse 65% 50% at 50% 55%, #93c5fd 0%, #818cf8 38%, transparent 80%)',
           }}
         />
 
@@ -194,7 +168,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ t }) => {
           className="absolute inset-x-0 bottom-0 h-16 sm:h-20"
           style={{
             background:
-              'linear-gradient(180deg, transparent 0%, rgba(255, 255, 255, 0.4) 40%, #ffffff 100%)',
+              'linear-gradient(180deg, transparent 0%, rgba(255, 255, 255, 0.5) 45%, #ffffff 100%)',
           }}
         />
       </div>

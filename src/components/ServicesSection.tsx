@@ -84,16 +84,6 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ t, onSelectSer
             </button>
           ))}
         </div>
-
-        {/* Bottom CTA Button */}
-        <div className="mt-12 text-center">
-          <a
-            href="#contact"
-            className="inline-flex items-center justify-center rounded-xl bg-[#1d7afc] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_10px_25px_-5px_rgba(29,122,252,0.5)] transition-all hover:bg-[#1a6be0] hover:shadow-[0_14px_30px_-5px_rgba(29,122,252,0.65)]"
-          >
-            {t.services.ctaButton}
-          </a>
-        </div>
       </div>
     </section>
   );

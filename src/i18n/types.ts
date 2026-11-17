@@ -42,7 +42,6 @@ export interface LocaleDictionary {
   nav: {
     home: string;
     services: string;
-    pricing: string;
     about: string;
     contact: string;
     requestQuote: string;
@@ -51,8 +50,6 @@ export interface LocaleDictionary {
     faqLink: string;
   };
   hero: {
-    customersCount: string;
-    customersLabel: string;
     titleLine1Start: string;
     titleLine1Gradient: string;
     titleLine2: string;
@@ -87,20 +84,6 @@ export interface LocaleDictionary {
     titleGradient: string;
     subtitle: string;
     items: ServiceItem[];
-    ctaButton: string;
-  };
-  pricing: {
-    titleStart: string;
-    titleGradient: string;
-    subtitle: string;
-    planName: string;
-    spotsBadge: string;
-    planDescription: string;
-    price: string;
-    period: string;
-    subscribeBtn: string;
-    bookCallBtn: string;
-    features: string[];
   };
   testimonials: {
     titleStart: string;
@@ -115,26 +98,12 @@ export interface LocaleDictionary {
     titleStart: string;
     titleEnd: string;
     subtitle: string;
-    tabQuote: string;
-    tabCall: string;
     nameLabel: string;
     namePlaceholder: string;
-    emailLabel: string;
-    emailPlaceholder: string;
     phoneLabel: string;
     phonePlaceholder: string;
-    callTimeLabel: string;
-    callTimePlaceholder: string;
-    servicesLabel: string;
-    serviceOptions: { key: string; label: string }[];
-    budgetLabel: string;
-    budgetOptions: string[];
-    projectLabel: string;
-    projectPlaceholder: string;
-    attachLabel: string;
-    attachClick: string;
-    attachOr: string;
-    attachHint: string;
+    commentLabel: string;
+    commentPlaceholder: string;
     agreeStart: string;
     termsLink: string;
     agreeAnd: string;
@@ -146,9 +115,11 @@ export interface LocaleDictionary {
     errorMissing: string;
     errorAgree: string;
     errorServer: string;
-    trustedBy: string;
-    reviewsText: string;
-    followUs: string;
+    directContactTitle: string;
+    emailLabel: string;
+    phoneDirectLabel: string;
+    telegramLabel: string;
+    instagramLabel: string;
   };
   network: {
     titleStart: string;
@@ -180,6 +151,7 @@ export interface LocaleDictionary {
   footer: {
     tagline: string;
     followUs: string;
+    contactsTitle: string;
     colCompany: string;
     colServices: string;
     colSupport: string;

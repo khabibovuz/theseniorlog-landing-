@@ -24,7 +24,6 @@ export const Navbar: React.FC<NavbarProps> = ({ lang, t }) => {
   const navItems = [
     { label: t.nav.home, href: '#hero', active: true },
     { label: t.nav.services, href: '#services', hasDropdown: true },
-    { label: t.nav.pricing, href: '#pricing' },
     { label: t.nav.about, href: '#performance' },
     { label: t.nav.contact, href: '#contact' },
   ];

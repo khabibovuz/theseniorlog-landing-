@@ -19,7 +19,6 @@ export const translations: Record<LangCode, LocaleDictionary> = {
     nav: {
       home: 'Главная',
       services: 'Услуги',
-      pricing: 'Тарифы',
       about: 'О нас',
       contact: 'Контакты',
       requestQuote: 'Оставить заявку',
@@ -28,8 +27,6 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       faqLink: 'Вопросы и ответы',
     },
     hero: {
-      customersCount: '450+',
-      customersLabel: 'Довольных клиентов',
       titleLine1Start: 'Ускорьте ',
       titleLine1Gradient: 'Ваш бизнес',
       titleLine2: 'С передовой разработкой',
@@ -38,7 +35,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       subtitle:
         'От веб-платформ и мобильных приложений до сложных API-интеграций и интеллектуальных ботов — мы создаём надёжные решения на современном стеке для устойчивого роста вашего бизнеса.',
       ctaSecondary: 'Наши услуги',
-      ctaPrimary: 'Бесплатная консультация',
+      ctaPrimary: 'Связаться с нами',
       trustedIntro:
         'Внедряем передовые цифровые технологии для компаний из разных отраслей, ускоряя процессы и масштабируя прибыль.',
     },
@@ -48,7 +45,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       subtitle:
         'Продукты The Senior Log созданы для повышения эффективности, автоматизации рутины и быстрого запуска цифровых сервисов.',
       modalClose: 'Закрыть',
-      modalCta: 'Запросить демо',
+      modalCta: 'Связаться с нами',
       modalFeaturesTitle: 'Ключевые возможности',
       items: [
         {
@@ -127,7 +124,6 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       titleGradient: 'Создано для вашего успеха',
       subtitle:
         'В The Senior Log мы охватываем весь цикл разработки — от проектирования интерфейсов до продакшн-инфраструктуры и долгосрочной поддержки.',
-      ctaButton: 'Рассчитать проект',
       items: [
         {
           id: 'bot',
@@ -177,28 +173,6 @@ export const translations: Record<LangCode, LocaleDictionary> = {
             'Проектируем безопасные и быстрые API на Node.js и Python с REST, GraphQL и WebSockets для связки любых систем.',
           stack: 'Node.js, FastAPI, PostgreSQL, Redis, WebSockets',
         },
-      ],
-    },
-    pricing: {
-      titleStart: 'Гибкие ',
-      titleGradient: 'Тарифы под любые задачи',
-      subtitle:
-        'Выберите оптимальный формат сотрудничества: выделенная команда разработки по подписке или индивидуальный проектный подход.',
-      planName: 'Месячный тариф',
-      spotsBadge: '• Доступно 5 мест',
-      planDescription:
-        'Идеально для компаний с постоянными задачами развития: выделенные senior-инженеры, быстрые релизы и приоритетная поддержка.',
-      price: '$3000',
-      period: '/в месяц',
-      subscribeBtn: 'Подключить тариф',
-      bookCallBtn: 'Записаться на звонок',
-      features: [
-        'Проактивная поддержка и мониторинг',
-        'Приоритетный доступ к команде',
-        'Ежемесячные стратегические сессии',
-        'Гарантия оперативного исправления багов',
-        'Гибкое распределение задач по спринтам',
-        'Прозрачный трекинг производительности',
       ],
     },
     testimonials: {
@@ -287,36 +261,15 @@ export const translations: Record<LangCode, LocaleDictionary> = {
     contact: {
       titleStart: 'Свяжитесь с ',
       titleBrand: 'The Senior Log',
-      titleEnd: ' – Ваш путь начинается здесь',
+      titleEnd: ' – Запрос на связь',
       subtitle:
-        'Готовы сделать следующий шаг? Запишитесь на консультацию или заполните короткий бриф, чтобы обсудить ваш проект.',
-      tabQuote: 'Запросить расчёт',
-      tabCall: 'Заказать звонок',
-      nameLabel: 'Имя',
+        'Оставьте свои контактные данные и краткий комментарий. Мы свяжемся с вами в ближайшее время.',
+      nameLabel: 'Ваше имя',
       namePlaceholder: 'Введите ваше имя',
-      emailLabel: 'Ваш Email',
-      emailPlaceholder: 'you@company.com',
-      phoneLabel: 'Telegram или телефон',
-      phonePlaceholder: '@username или +998 90 123 45 67',
-      callTimeLabel: 'Удобное время для созвона',
-      callTimePlaceholder: 'Например: Завтра, 15:00 (UTC+5)',
-      servicesLabel: 'Необходимые услуги',
-      serviceOptions: [
-        { key: 'bot', label: 'Разработка ботов' },
-        { key: 'desktop', label: 'Десктоп-приложения' },
-        { key: 'webapp', label: 'Веб-приложения' },
-        { key: 'website', label: 'Корпоративные сайты' },
-        { key: 'extension', label: 'Расширения браузера' },
-        { key: 'api', label: 'Разработка API' },
-      ],
-      budgetLabel: 'Ориентировочный бюджет',
-      budgetOptions: ['< $5k', '$5k–$8k', '$10k+'],
-      projectLabel: 'Расскажите о проекте',
-      projectPlaceholder: 'Опишите цели, ключевые функции и желаемые сроки...',
-      attachLabel: 'Прикрепить файлы',
-      attachClick: 'Нажмите для загрузки',
-      attachOr: 'или перетащите файлы',
-      attachHint: 'PDF, DOCX, PNG, JPG, ZIP до 15 МБ',
+      phoneLabel: 'Номер телефона',
+      phonePlaceholder: '+998 50 222 22 13',
+      commentLabel: 'Комментарий к запросу',
+      commentPlaceholder: 'Опишите вашу задачу, вопрос или пожелания...',
       agreeStart: 'Я согласен с ',
       termsLink: 'Условиями использования',
       agreeAnd: ' и ',
@@ -325,13 +278,15 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       submittingBtn: 'Отправка...',
       successTitle: 'Заявка успешно принята!',
       successDesc:
-        'Благодарим за обращение в The Senior Log. Наш менеджер свяжется с вами в ближайшее время.',
-      errorMissing: 'Пожалуйста, укажите имя и email или телефон.',
+        'Благодарим за обращение! Наш специалист свяжется с вами по указанному телефону в ближайшее время.',
+      errorMissing: 'Пожалуйста, укажите ваше имя и номер телефона.',
       errorAgree: 'Необходимо подтвердить согласие с условиями и политикой.',
       errorServer: 'Ошибка при отправке. Попробуйте ещё раз чуть позже.',
-      trustedBy: 'Нам доверяют',
-      reviewsText: '5.0 (42 отзыва)',
-      followUs: 'Мы в соцсетях',
+      directContactTitle: 'Прямые контакты',
+      emailLabel: 'Email',
+      phoneDirectLabel: 'Телефон',
+      telegramLabel: 'Telegram',
+      instagramLabel: 'Instagram',
     },
     network: {
       titleStart: 'Наша партнёрская ',
@@ -362,7 +317,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       titleGradient: 'Вопросы',
       subtitle:
         'Мы всегда на связи! Если не нашли нужный ответ, свяжитесь с нашей командой для персональной консультации.',
-      ctaButton: 'Бесплатная консультация',
+      ctaButton: 'Связаться с нами',
       items: [
         {
           question: 'Как The Senior Log подходит к разработке ПО под ключ?',
@@ -387,7 +342,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
         {
           question: 'Как начать сотрудничество с The Senior Log?',
           answer:
-            'Просто заполните форму на сайте или закажите бесплатный звонок. В течение 24 часов мы проведём первичный созвон, оценим сроки и предложим оптимальный план запуска.',
+            'Просто оставьте заявку в форме ниже или свяжитесь с нами по телефону или Telegram. В течение 24 часов мы проведём первичную консультацию и предложим решение.',
         },
       ],
     },
@@ -396,7 +351,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       titleWhite: 'бизнес на новый уровень?',
       subtitle:
         'Станьте партнёром The Senior Log для создания инновационных и масштабируемых IT-решений под ваши задачи.',
-      ctaButton: 'Бесплатная консультация',
+      ctaButton: 'Связаться с нами',
       marqueeTop: [
         'РАЗРАБОТКА ПО',
         '98% УСПЕШНЫХ ПРОЕКТОВ',
@@ -413,6 +368,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
     footer: {
       tagline: 'Преобразуем бизнес с помощью передовой разработки программного обеспечения.',
       followUs: 'Мы в соцсетях',
+      contactsTitle: 'Контакты',
       colCompany: 'Компания',
       colServices: 'Услуги',
       colSupport: 'Поддержка',
@@ -433,7 +389,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
         { label: 'Частые вопросы', href: '#faq' },
         { label: 'Политика конфиденциальности', href: '#privacy', modal: 'privacy' },
         { label: 'Условия использования', href: '#terms', modal: 'terms' },
-        { label: 'Запросить расчёт', href: '#contact' },
+        { label: 'Связаться с нами', href: '#contact' },
       ],
       copyright: '© 2026 The Senior Log (TSL). Все права защищены.',
       privacy: 'Конфиденциальность',
@@ -444,17 +400,17 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       privacyTitle: 'Политика конфиденциальности',
       privacyBody: [
         'The Senior Log (TSL) уважает конфиденциальность персональных данных и информации о проектах, переданной через сайт theseniorlog.uz.',
-        'Указанные контактные данные (имя, email, телефон, описание задачи и прикреплённые материалы) используются исключительно для оценки проекта и обратной связи.',
-        'Мы не передаём ваши данные третьим лицам без вашего прямого согласия, за исключением случаев, предусмотренных законодательством.',
+        'Указанные контактные данные (имя, номер телефона и комментарий) используются исключительно для обратной связи и обсуждения проекта.',
+        'Мы не передаём ваши данные третьим лицам без вашего прямого согласия.',
       ],
       termsTitle: 'Условия использования',
       termsBody: [
-        'Материалы на сайте theseniorlog.uz носят информационный характер и не являются публичной офертой.',
-        'Точные сроки, стоимость и объём разработки фиксируются в индивидуальном договоре или техническом задании после консультации.',
+        'Материалы на сайте theseniorlog.uz носят ознакомительный характер.',
+        'Точные сроки, стоимость и условия разработки определяются в индивидуальном договоре после консультации.',
       ],
       cookiesTitle: 'Использование файлов Cookie',
       cookiesBody: [
-        'Мы используем технические файлы cookie и локальное хранилище браузера исключительно для сохранения выбранного языка (/ru, /uz, /en) и стабильной работы интерфейса.',
+        'Мы используем технические файлы cookie исключительно для сохранения выбранного языка (/ru, /uz, /en) и корректной работы интерфейса.',
       ],
     },
   },
@@ -471,17 +427,14 @@ export const translations: Record<LangCode, LocaleDictionary> = {
     nav: {
       home: 'Bosh sahifa',
       services: 'Xizmatlar',
-      pricing: 'Tariflar',
       about: 'Biz haqimizda',
       contact: 'Aloqa',
-      requestQuote: 'Buyurtma berish',
+      requestQuote: 'So‘rov qoldirish',
       solutionsLink: 'Raqamli yechimlar',
       networkLink: 'Ekotizim',
       faqLink: 'Ko‘p beriladigan savollar',
     },
     hero: {
-      customersCount: '450+',
-      customersLabel: 'Mamnun mijozlar',
       titleLine1Start: 'Biznesingizni ',
       titleLine1Gradient: 'Yangi bosqichga',
       titleLine2: 'Zamonaviy dasturiy',
@@ -490,7 +443,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       subtitle:
         'Web va mobil ilovalardan tortib murakkab API integratsiyalari hamda aqlli Telegram botlargacha — biznesingiz o‘sishi uchun ishonchli, tezkor va kengaytiriladigan raqamli tizimlarni yaratamiz.',
       ctaSecondary: 'Xizmatlarni ko‘rish',
-      ctaPrimary: 'Bepul konsultatsiya',
+      ctaPrimary: 'Biz bilan bog‘lanish',
       trustedIntro:
         'Turli sohalardagi kompaniyalar uchun samaradorlik va o‘sishni ta’minlaydigan zamonaviy raqamli yechimlarni joriy etamiz.',
     },
@@ -500,7 +453,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       subtitle:
         'The Senior Log mahsulotlari biznes jarayonlarini tezlashtirish, xarajatlarni kamaytirish va mijozlarga xizmat sifatini oshirish uchun yaratilgan.',
       modalClose: 'Yopish',
-      modalCta: 'Demo so‘rash',
+      modalCta: 'Bog‘lanish',
       modalFeaturesTitle: 'Asosiy imkoniyatlar',
       items: [
         {
@@ -579,7 +532,6 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       titleGradient: 'Sizning muvaffaqiyatingiz uchun',
       subtitle:
         'The Senior Log’da biz g‘oyadan to tayyor mahsulot va texnik qo‘llab-quvvatlashgacha bo‘lgan to‘liq IT siklini taqdim etamiz.',
-      ctaButton: 'Narx hisoblash',
       items: [
         {
           id: 'bot',
@@ -629,28 +581,6 @@ export const translations: Record<LangCode, LocaleDictionary> = {
             'Tizimlaringizni uzluksiz bog‘lash uchun Node.js va Python’da xavfsiz REST, GraphQL hamda WebSocket API’lar.',
           stack: 'Node.js, FastAPI, PostgreSQL, Redis, WebSockets',
         },
-      ],
-    },
-    pricing: {
-      titleStart: 'Har bir ehtiyoj uchun ',
-      titleGradient: 'Moslashuvchan tariflar',
-      subtitle:
-        'Biznesingiz uchun eng qulay hamkorlik formatini tanlang: doimiy oylik rivojlantirish yoki alohida loyiha shartnomasi.',
-      planName: 'Oylik tarif',
-      spotsBadge: '• 5 ta joy mavjud',
-      planDescription:
-        'Doimiy rivojlanish va texnik qo‘llab-quvvatlashga muhtoj bizneslar uchun: tezkor relizlar, barqarorlik va ajratilgan senior jamoa.',
-      price: '$3000',
-      period: '/oyiga',
-      subscribeBtn: 'Tarifga ulanish',
-      bookCallBtn: 'Konsultatsiya belgilash',
-      features: [
-        'Proaktiv texnik xizmat va monitoring',
-        'Jamoaga ustuvor (prioritet) kirish',
-        'Oylik strategik sessiyalar',
-        'Xatolarni tezkor tuzatish kafolati',
-        'Vazifalarni moslashuvchan taqsimlash',
-        'Samaradorlikni shaffof kuzatib borish',
       ],
     },
     testimonials: {
@@ -739,36 +669,15 @@ export const translations: Record<LangCode, LocaleDictionary> = {
     contact: {
       titleStart: '',
       titleBrand: 'The Senior Log',
-      titleEnd: ' bilan bog‘laning – Loyihangiz shu yerdan boshlanadi',
+      titleEnd: ' – Aloqa so‘rovi',
       subtitle:
-        'Keyingi qadamga tayyormisiz? Qo‘ng‘iroq belgilang yoki qisqacha so‘rov qoldiring — jamoamiz g‘oyangizni ro‘yobga chiqaradi.',
-      tabQuote: 'Narx so‘rash',
-      tabCall: 'Qo‘ng‘iroq belgilash',
+        'Ma’lumotlaringiz va qisqacha izoh qoldiring. Mutaxassisimiz tez orada siz bilan bog‘lanadi.',
       nameLabel: 'Ismingiz',
       namePlaceholder: 'To‘liq ismingizni kiriting',
-      emailLabel: 'Email manzilingiz',
-      emailPlaceholder: 'you@company.com',
-      phoneLabel: 'Telegram yoki telefon',
-      phonePlaceholder: '@username yoki +998 90 123 45 67',
-      callTimeLabel: 'Qulay suhbat vaqti',
-      callTimePlaceholder: 'Masalan: Ertaga, 15:00 (Toshkent vaqti)',
-      servicesLabel: 'Kerakli xizmatlar',
-      serviceOptions: [
-        { key: 'bot', label: 'Botlar yaratish' },
-        { key: 'desktop', label: 'Desktop dasturlar' },
-        { key: 'webapp', label: 'Web-ilovalar' },
-        { key: 'website', label: 'Web-sayt yaratish' },
-        { key: 'extension', label: 'Brauzer kengaytmalari' },
-        { key: 'api', label: 'API yaratish' },
-      ],
-      budgetLabel: 'Byudjetingiz',
-      budgetOptions: ['< $5k', '$5k–$8k', '$10k+'],
-      projectLabel: 'Loyihangiz haqida yozing',
-      projectPlaceholder: 'Loyiha maqsadi, asosiy funksiyalari va muddatlari haqida qisqacha...',
-      attachLabel: 'Fayl biriktirish',
-      attachClick: 'Yuklash uchun bosing',
-      attachOr: 'yoki faylni shu yerga tashlang',
-      attachHint: 'PDF, DOCX, PNG, JPG, ZIP (15 MB gacha)',
+      phoneLabel: 'Telefon raqamingiz',
+      phonePlaceholder: '+998 50 222 22 13',
+      commentLabel: 'Izoh yoki loyiha tafsiloti',
+      commentPlaceholder: 'Loyiha maqsadi, savolingiz yoki xohishingiz haqida qisqacha yozing...',
       agreeStart: 'Men ',
       termsLink: 'Foydalanish shartlari',
       agreeAnd: ' va ',
@@ -777,13 +686,15 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       submittingBtn: 'Yuborilmoqda...',
       successTitle: 'So‘rovingiz qabul qilindi!',
       successDesc:
-        'The Senior Log’ga murojaat qilganingiz uchun rahmat. Mutaxassisimiz tez orada siz bilan bog‘lanadi.',
-      errorMissing: 'Iltimos, ismingiz va email yoki telefon raqamingizni kiriting.',
+        'Rahmat! Mutaxassisimiz ko‘rsatilgan telefon raqami orqali tez orada siz bilan bog‘lanadi.',
+      errorMissing: 'Iltimos, ismingiz va telefon raqamingizni kiriting.',
       errorAgree: 'Shartlar va maxfiylik siyosatiga rozilik bildirishingiz zarur.',
       errorServer: 'Yuborishda xatolik yuz berdi. Birozdan so‘ng qayta urinib ko‘ring.',
-      trustedBy: 'Bizga ishonishadi',
-      reviewsText: '5.0 (42 ta sharh)',
-      followUs: 'Ijtimoiy tarmoqlar',
+      directContactTitle: 'To‘g‘ridan-to‘g‘ri aloqa',
+      emailLabel: 'Elektron pochta',
+      phoneDirectLabel: 'Telefon',
+      telegramLabel: 'Telegram',
+      instagramLabel: 'Instagram',
     },
     network: {
       titleStart: 'Hamkorlik ',
@@ -814,7 +725,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       titleGradient: 'Savollar',
       subtitle:
         'Savolingizga javob topa olmadingizmi? Jamoamiz bilan bog‘laning va loyihangiz bo‘yicha bepul maslahat oling.',
-      ctaButton: 'Bepul konsultatsiya',
+      ctaButton: 'Biz bilan bog‘lanish',
       items: [
         {
           question: 'The Senior Log maxsus dasturiy ta’minotni qanday tartibda ishlab chiqadi?',
@@ -839,7 +750,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
         {
           question: 'Loyihani boshlash uchun nima qilish kerak?',
           answer:
-            'Saytdagi formani to‘ldiring yoki bepul konsultatsiyaga yoziling. 24 soat ichida bog‘lanib, loyiha muddati va byudjetini aniq baholab beramiz.',
+            'Saytdagi forma orqali qisqacha so‘rov qoldiring yoki to‘g‘ridan-to‘g‘ri telefon yoki Telegram orqali bog‘laning. 24 soat ichida bog‘lanib, taklifimizni beramiz.',
         },
       ],
     },
@@ -848,7 +759,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       titleWhite: 'bosqichga olib chiqishga tayyormisiz?',
       subtitle:
         'Biznesingizga moslashtirilgan innovatsion va kengaytiriladigan raqamli mahsulotlarni yaratish uchun The Senior Log bilan hamkorlik qiling.',
-      ctaButton: 'Bepul konsultatsiya',
+      ctaButton: 'Biz bilan bog‘lanish',
       marqueeTop: [
         'DASTURIY TA’MINOT',
         '98% MUVAFFAQIYAT',
@@ -865,6 +776,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
     footer: {
       tagline: 'Biznesingizni zamonaviy dasturiy ta’minot yechimlari bilan kuchaytiramiz.',
       followUs: 'Ijtimoiy tarmoqlar',
+      contactsTitle: 'Aloqa',
       colCompany: 'Kompaniya',
       colServices: 'Xizmatlar',
       colSupport: 'Qo‘llab-quvvatlash',
@@ -885,7 +797,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
         { label: 'Savol-javoblar', href: '#faq' },
         { label: 'Maxfiylik siyosati', href: '#privacy', modal: 'privacy' },
         { label: 'Foydalanish shartlari', href: '#terms', modal: 'terms' },
-        { label: 'Narx so‘rash', href: '#contact' },
+        { label: 'Bog‘lanish', href: '#contact' },
       ],
       copyright: '© 2026 The Senior Log (TSL). Barcha huquqlar himoyalangan.',
       privacy: 'Maxfiylik',
@@ -895,13 +807,13 @@ export const translations: Record<LangCode, LocaleDictionary> = {
     legal: {
       privacyTitle: 'Maxfiylik siyosati',
       privacyBody: [
-        'The Senior Log (TSL) foydalanuvchilar tomonidan theseniorlog.uz sayti orqali yuborilgan shaxsiy va loyiha ma’lumotlarining maxfiyligini qat’iy himoya qiladi.',
-        'Taqdim etilgan kontakt ma’lumotlari va fayllar faqat loyihani baholash hamda siz bilan bog‘lanish maqsadida qo‘llaniladi.',
+        'The Senior Log (TSL) foydalanuvchilar tomonidan theseniorlog.uz sayti orqali yuborilgan shaxsiy va aloqa ma’lumotlarining maxfiyligini qat’iy himoya qiladi.',
+        'Taqdim etilgan ism, telefon raqami va izohlar faqat siz bilan bog‘lanish hamda loyihangizni muhokama qilish maqsadida qo‘llaniladi.',
         'Ma’lumotlaringiz sizning roziligingizsiz uchinchi shaxslarga berilmaydi.',
       ],
       termsTitle: 'Foydalanish shartlari',
       termsBody: [
-        'theseniorlog.uz saytidagi barcha narx va tavsiflar tanishtiruv xususiyatiga ega bo‘lib, ommaviy oferta hisoblanmaydi.',
+        'theseniorlog.uz saytidagi barcha tavsiflar tanishtiruv xususiyatiga ega bo‘lib, ommaviy oferta hisoblanmaydi.',
         'Loyihaning aniq muddati, qiymati va shartlari maslahatlashuvdan so‘ng alohida shartnoma asosida belgilanadi.',
       ],
       cookiesTitle: 'Cookie fayllardan foydalanish',
@@ -923,17 +835,14 @@ export const translations: Record<LangCode, LocaleDictionary> = {
     nav: {
       home: 'Home',
       services: 'Services',
-      pricing: 'Pricing',
       about: 'About Us',
       contact: 'Contact',
-      requestQuote: 'Request a Quote',
+      requestQuote: 'Request Quote',
       solutionsLink: 'Digital Solutions',
       networkLink: 'Our Network',
       faqLink: 'FAQs',
     },
     hero: {
-      customersCount: '450+',
-      customersLabel: 'Satisfied Customers',
       titleLine1Start: 'Transform ',
       titleLine1Gradient: 'Your Business',
       titleLine2: 'With Cutting-Edge',
@@ -941,8 +850,8 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       titleLine3Gradient: 'Development',
       subtitle:
         'From web and mobile applications to third-party API integrations and smart bot automation, we craft scalable, custom solutions built on modern stacks to power future-proof digital growth.',
-      ctaSecondary: 'Explore Our Services',
-      ctaPrimary: 'Get a Free Consultation',
+      ctaSecondary: 'Explore Services',
+      ctaPrimary: 'Get in Touch',
       trustedIntro:
         'Delivering exceptional digital solutions and engineering precision to companies across diverse industries, driving measurable growth.',
     },
@@ -952,7 +861,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       subtitle:
         'Our proprietary platforms are engineered to boost operational efficiency, automate workflows, and scale modern businesses.',
       modalClose: 'Close',
-      modalCta: 'Request a Demo',
+      modalCta: 'Contact Us',
       modalFeaturesTitle: 'Core Capabilities',
       items: [
         {
@@ -1031,7 +940,6 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       titleGradient: 'Tailored for Your Success',
       subtitle:
         'At The Senior Log, we provide end-to-end engineering services designed to elevate your business—from custom software architecture to seamless integrations.',
-      ctaButton: 'Get a Quote',
       items: [
         {
           id: 'bot',
@@ -1081,28 +989,6 @@ export const translations: Record<LangCode, LocaleDictionary> = {
             'Architect secure, low-latency APIs with Node.js, FastAPI, REST, GraphQL, and WebSockets to power your ecosystem.',
           stack: 'Node.js, FastAPI, PostgreSQL, Redis, WebSockets',
         },
-      ],
-    },
-    pricing: {
-      titleStart: 'Flexible ',
-      titleGradient: 'Plans for Every Need',
-      subtitle:
-        'Choose the right engagement model for your business—whether you need continuous dedicated engineering or a custom project scope.',
-      planName: 'Monthly Plan',
-      spotsBadge: '• 5 Spots Available',
-      planDescription:
-        'Designed for businesses with continuous development needs, offering senior velocity and fast support to keep your roadmap on track.',
-      price: '$3000',
-      period: '/per month',
-      subscribeBtn: 'Subscribe',
-      bookCallBtn: 'Book a Consultation',
-      features: [
-        'Proactive Maintenance',
-        'Priority Access',
-        'Monthly Strategy Sessions',
-        'Bug Fixing Guarantee',
-        'Flexible Task Allocation',
-        'Performance Tracking',
       ],
     },
     testimonials: {
@@ -1191,51 +1077,32 @@ export const translations: Record<LangCode, LocaleDictionary> = {
     contact: {
       titleStart: 'Connect with ',
       titleBrand: 'The Senior Log',
-      titleEnd: ' – Your Journey Starts Here',
+      titleEnd: ' – Contact Request',
       subtitle:
-        "Ready to take the next step? Book a call or fill out our form to connect with our team. We're here to turn your vision into reality.",
-      tabQuote: 'Get a Quote',
-      tabCall: 'Book a Call',
-      nameLabel: 'Name',
-      namePlaceholder: 'Enter full name',
-      emailLabel: 'Your Email',
-      emailPlaceholder: 'you@company.com',
-      phoneLabel: 'Telegram or Phone',
-      phonePlaceholder: '@username or +998 90 123 45 67',
-      callTimeLabel: 'Preferred Call Window',
-      callTimePlaceholder: 'e.g., Tomorrow at 15:00 (UTC+5)',
-      servicesLabel: 'Services you need',
-      serviceOptions: [
-        { key: 'bot', label: 'Bot Development' },
-        { key: 'desktop', label: 'Desktop Development' },
-        { key: 'webapp', label: 'Web App Development' },
-        { key: 'website', label: 'Website Development' },
-        { key: 'extension', label: 'Extension Development' },
-        { key: 'api', label: 'API Development' },
-      ],
-      budgetLabel: 'Your Budget',
-      budgetOptions: ['< $5k', '$5k–$8k', '$10k+'],
-      projectLabel: 'Tell us about your project',
-      projectPlaceholder: 'Share your project goals, features, and timeline...',
-      attachLabel: 'Attach files',
-      attachClick: 'Click to upload',
-      attachOr: 'or drag and drop',
-      attachHint: 'PDF, DOCX, PNG, JPG, ZIP up to 15MB',
+        "Leave your name, phone number, and a brief note. Our team will contact you directly.",
+      nameLabel: 'Your Name',
+      namePlaceholder: 'Enter your full name',
+      phoneLabel: 'Phone Number',
+      phonePlaceholder: '+998 50 222 22 13',
+      commentLabel: 'Comment or Inquiry',
+      commentPlaceholder: 'Tell us briefly about your project, request, or timeline...',
       agreeStart: 'I agree to the ',
       termsLink: 'Terms & Conditions',
       agreeAnd: ' and ',
       privacyLink: 'Privacy Policy',
-      submitBtn: 'Submit a request',
-      submittingBtn: 'Submitting...',
-      successTitle: 'Request received!',
+      submitBtn: 'Send Request',
+      submittingBtn: 'Sending...',
+      successTitle: 'Request Received!',
       successDesc:
-        'Thank you for reaching out to The Senior Log. A senior engineer will review your request and reply shortly.',
-      errorMissing: 'Please provide your name and email or phone.',
+        'Thank you for reaching out to The Senior Log. A specialist will call you shortly.',
+      errorMissing: 'Please provide both your name and phone number.',
       errorAgree: 'Please agree to the Terms & Conditions and Privacy Policy.',
-      errorServer: 'Failed to submit your request. Please try again shortly.',
-      trustedBy: 'Trusted by',
-      reviewsText: '5.0 (42 Reviews)',
-      followUs: 'Follow us Social Media',
+      errorServer: 'Failed to submit request. Please try again shortly.',
+      directContactTitle: 'Direct Contacts',
+      emailLabel: 'Email',
+      phoneDirectLabel: 'Phone',
+      telegramLabel: 'Telegram',
+      instagramLabel: 'Instagram',
     },
     network: {
       titleStart: 'Our Collaborative ',
@@ -1266,7 +1133,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       titleGradient: 'Questions',
       subtitle:
         "We're here to help! If you didn't find the answer you were looking for, feel free to reach out to our team for personalized support.",
-      ctaButton: 'Get a Free Consultation',
+      ctaButton: 'Contact Us',
       items: [
         {
           question: 'How does The Senior Log approach custom software development?',
@@ -1291,7 +1158,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
         {
           question: 'How do I get started with The Senior Log?',
           answer:
-            'Submit your project details using the quote form above or book a free consultation call. Within 24 hours we will propose a clear roadmap and estimate.',
+            'Leave a request in the contact form or call us directly. Within 24 hours we will contact you to discuss your project.',
         },
       ],
     },
@@ -1300,7 +1167,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       titleWhite: 'Business to the Next Level?',
       subtitle:
         "Partner with The Senior Log to build innovative, scalable software tailored to your exact needs. Let's create something exceptional together.",
-      ctaButton: 'Get a Free Consultation',
+      ctaButton: 'Get in Touch',
       marqueeTop: [
         'SOFTWARE DEVELOPMENT',
         '98% SUCCESS RATE',
@@ -1317,6 +1184,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
     footer: {
       tagline: 'Transform your business with cutting-edge software engineering.',
       followUs: 'Follow us Social Media',
+      contactsTitle: 'Contacts',
       colCompany: 'Company',
       colServices: 'Services',
       colSupport: 'Support',
@@ -1337,7 +1205,7 @@ export const translations: Record<LangCode, LocaleDictionary> = {
         { label: 'FAQs', href: '#faq' },
         { label: 'Privacy Policy', href: '#privacy', modal: 'privacy' },
         { label: 'Terms & Conditions', href: '#terms', modal: 'terms' },
-        { label: 'Request a Quote', href: '#contact' },
+        { label: 'Contact Us', href: '#contact' },
       ],
       copyright: '© 2026 The Senior Log (TSL). All Rights Reserved.',
       privacy: 'Privacy',
@@ -1348,12 +1216,12 @@ export const translations: Record<LangCode, LocaleDictionary> = {
       privacyTitle: 'Privacy Policy',
       privacyBody: [
         'The Senior Log (TSL) respects your privacy and protects all personal and project information submitted via theseniorlog.uz.',
-        'Contact details, project descriptions, and attachments are used solely to evaluate your inquiry and communicate regarding your project.',
+        'Submitted names, phone numbers, and inquiry comments are used solely to evaluate your request and contact you directly.',
         'We never sell or share your information with third parties without your explicit authorization.',
       ],
       termsTitle: 'Terms & Conditions',
       termsBody: [
-        'Information and pricing displayed on theseniorlog.uz are provided for general informational purposes.',
+        'Information displayed on theseniorlog.uz is provided for general informational purposes.',
         'Final timelines, deliverables, and commercial terms are established in a mutual service agreement following technical discovery.',
       ],
       cookiesTitle: 'Cookie Policy',
