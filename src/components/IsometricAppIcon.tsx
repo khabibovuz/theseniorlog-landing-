@@ -1,5 +1,4 @@
 import React from 'react';
-import { TslLogoMark } from './TslLogo';
 
 interface IsometricAppIconProps {
   variant: 'blue' | 'green' | 'cyan';
@@ -88,7 +87,12 @@ export const IsometricAppIcon: React.FC<IsometricAppIconProps> = ({
           </svg>
         )}
         {variant === 'cyan' && (
-          <TslLogoMark className="h-2/5 w-3/4 text-white drop-shadow-sm" />
+          <img
+            src="/brand/tsl-mark-white.png"
+            alt="TSL"
+            className="h-2/5 w-3/4 object-contain select-none drop-shadow-md"
+            draggable={false}
+          />
         )}
       </div>
     </div>

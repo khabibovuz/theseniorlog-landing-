@@ -52,7 +52,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ t, onSelectSer
               }`}
             >
               {/* Subtle corner watermark matching Image 3 */}
-              <TslLogoMark className="pointer-events-none absolute -bottom-3 -right-3 h-16 w-auto text-slate-100 transition-colors duration-300 group-hover:text-blue-50" />
+              <TslLogoMark variant="light" className="pointer-events-none absolute -bottom-2 -right-2 h-14 w-auto opacity-[0.04] transition-opacity duration-300 group-hover:opacity-10" />
 
               {/* Top row: Icon box + hover arrow */}
               <div className="flex items-start justify-between">
